@@ -44,7 +44,7 @@ videojuego, módulo `src/fun.js`), **Temas** (gestionar y añadir temas) y **Mé
 ## Estructura
 
 - `index.html`: la página completa, lista para servir (GitHub Pages).
-- `src/page.html`: estilos y marcado. `src/pack-tema0.js`, `src/pack-tema1.js` y `src/pack-tema2.js`: bancos de contenidos de los temas 0, 1 y 2 de electricidad y ofimática; `src/pack-so-tema1.js`: Tema 1 de Sistemas Operativos. `src/app.js`: lógica de los juegos.
+- `src/page.html`: estilos y marcado. `src/pack-tema0.js`, `src/pack-tema1.js` y `src/pack-tema2.js`: bancos de contenidos de los temas 0, 1 y 2 de electricidad y ofimática; `src/pack-so-tema1.js`: Tema 1 de Sistemas Operativos; `src/pack-mme-ut21.js`: UT2.1 de Montaje y Mantenimiento de Equipos (chasis, placa base y conectores). `src/app.js`: lógica de los juegos.
 - `src/fun.js` (opcional): pestaña FUN. Define `window.FUN = { mount(root, api), unmount() }` dentro de una IIFE; el contrato está en `DISENO.md`.
 - `src/build.sh`: comprueba la sintaxis y reconstruye `index.html` a partir de los ficheros anteriores.
 - `DISENO.md`: colores, tipografía, espaciado, componentes y el contrato del módulo FUN.
